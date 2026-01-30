@@ -1,0 +1,262 @@
+.consultancy-page {
+    padding-top: 70px;
+}
+
+/* Hero Section */
+.consultancy-hero {
+    position: relative;
+    padding: var(--space-24) 0 var(--space-16);
+    text-align: center;
+    overflow: hidden;
+}
+
+.consultancy-hero h1 {
+    font-size: clamp(var(--text-3xl), 5vw, var(--text-5xl));
+    margin: var(--space-4) 0 var(--space-4);
+}
+
+.consultancy-hero__subtitle {
+    font-size: var(--text-xl);
+    color: var(--color-text-primary);
+    font-weight: 500;
+    margin-bottom: var(--space-4);
+}
+
+.consultancy-hero__description {
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: var(--text-lg);
+    color: var(--color-text-secondary);
+}
+
+.consultancy-hero__glow {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 600px;
+    height: 400px;
+    background: radial-gradient(ellipse at center, rgba(16, 185, 129, 0.15) 0%, transparent 70%);
+    filter: blur(60px);
+    z-index: -1;
+}
+
+/* Client Type Selector */
+.consultancy-clients {
+    padding: var(--space-12) 0;
+    background: var(--color-bg-section);
+    border-top: 1px solid var(--color-border);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.consultancy-clients__title {
+    text-align: center;
+    font-size: var(--text-2xl);
+    margin-bottom: var(--space-2);
+}
+
+.consultancy-clients__subtitle {
+    text-align: center;
+    font-size: var(--text-base);
+    color: var(--color-text-muted);
+    margin-bottom: var(--space-8);
+}
+
+.consultancy-clients__grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: var(--space-4);
+}
+
+.consultancy-client {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-3);
+    padding: var(--space-6);
+    background: var(--color-bg-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    cursor: pointer;
+    transition: all var(--transition-normal);
+}
+
+.consultancy-client:hover {
+    border-color: var(--color-border-hover);
+    transform: translateY(-2px);
+}
+
+.consultancy-client--active {
+    border-color: var(--color-primary);
+    background: rgba(16, 185, 129, 0.1);
+    box-shadow: var(--shadow-glow);
+}
+
+.consultancy-client__icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-text-secondary);
+    transition: color var(--transition-fast);
+}
+
+.consultancy-client--active .consultancy-client__icon {
+    color: var(--color-primary-light);
+}
+
+.consultancy-client__icon svg {
+    width: 32px;
+    height: 32px;
+}
+
+.consultancy-client__title {
+    font-size: var(--text-sm);
+    font-weight: 500;
+    color: var(--color-text-secondary);
+    transition: color var(--transition-fast);
+}
+
+.consultancy-client--active .consultancy-client__title {
+    color: var(--color-text-primary);
+}
+
+/* Services Section */
+.consultancy-services {
+    background: var(--color-bg-dark);
+}
+
+.consultancy-services__header {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto var(--space-12);
+}
+
+.consultancy-services__header h2 {
+    font-size: var(--text-3xl);
+    margin-bottom: var(--space-2);
+}
+
+.consultancy-services__subtitle {
+    font-size: var(--text-xl);
+    color: var(--color-primary-light);
+    margin-bottom: var(--space-4);
+}
+
+.consultancy-services__description {
+    font-size: var(--text-lg);
+    color: var(--color-text-secondary);
+}
+
+.consultancy-services__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-6);
+}
+
+.consultancy-service-card {
+    padding: var(--space-8);
+    background: var(--color-bg-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    transition: all var(--transition-normal);
+}
+
+.consultancy-service-card:hover {
+    border-color: var(--color-border-hover);
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-glow);
+}
+
+.consultancy-service-card__emoji {
+    font-size: var(--text-4xl);
+    display: block;
+    margin-bottom: var(--space-4);
+}
+
+.consultancy-service-card__title {
+    font-size: var(--text-xl);
+    font-weight: 600;
+    margin-bottom: var(--space-3);
+}
+
+.consultancy-service-card__description {
+    font-size: var(--text-sm);
+    color: var(--color-text-secondary);
+    line-height: var(--leading-relaxed);
+    margin: 0;
+}
+
+/* CTA Section */
+.consultancy-cta {
+    background: var(--color-bg-section);
+}
+
+.consultancy-cta__content {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+    padding: var(--space-12);
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.1) 0%, rgba(16, 185, 129, 0.02) 100%);
+    border: 1px solid rgba(16, 185, 129, 0.2);
+    border-radius: var(--radius-2xl);
+}
+
+.consultancy-cta__content h2 {
+    font-size: var(--text-3xl);
+    margin-bottom: var(--space-4);
+}
+
+.consultancy-cta__content>p {
+    font-size: var(--text-lg);
+    color: var(--color-text-secondary);
+    margin-bottom: var(--space-8);
+}
+
+.consultancy-cta__actions {
+    display: flex;
+    justify-content: center;
+    gap: var(--space-4);
+    flex-wrap: wrap;
+}
+
+.consultancy-cta__actions .btn-primary {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .consultancy-clients__grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .consultancy-services__grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .consultancy-hero {
+        padding: var(--space-16) 0 var(--space-10);
+    }
+
+    .consultancy-clients__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .consultancy-client {
+        padding: var(--space-4);
+    }
+
+    .consultancy-cta__content {
+        padding: var(--space-8);
+    }
+
+    .consultancy-cta__actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
